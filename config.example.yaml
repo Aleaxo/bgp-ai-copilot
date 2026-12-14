@@ -1,0 +1,11 @@
+mikrotik:
+  host: "198.51.100.10"
+  port: 22
+  username: "admin"
+  password: "CHANGE_ME"
+
+linux_vps:
+  host: "203.0.113.20"
+  port: 22
+  username: "root"
+  key_path: "~/.ssh/id_ed25519"
